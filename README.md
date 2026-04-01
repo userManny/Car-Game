@@ -54,7 +54,7 @@ git clone https://github.com/userManny/Rush-Hour.git
 
 ## 🌐 Play Online  
 If hosted on GitHub Pages, you can play here:  
-👉 [**Play Rush Hour**](https://usermanny.github.io/Rush-Hour/)  
+👉 [**Play Rush Hour**](https://rush-hour-react.vercel.app/)  
 
 ---
 
